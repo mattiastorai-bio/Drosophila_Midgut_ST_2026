@@ -13,9 +13,9 @@ The *Drosophila melanogaster* midgut is an established model for studying stem c
 The code is divided into two primary sections matching the experimental conditions:
 
 ```
-Drosophila\_Midgut\_ST\_2025/
-├── WT/              # All scripts \& analysis for the Wild Type dataset (111125\_ST)
-└── Mutant/          # All scripts \& comparative analysis for the Apc KO mutant dataset (03slide4)
+Drosophila_Midgut_ST_2026/
+├── WT/              # All scripts & analysis for the Wild Type dataset (111125_ST)
+└── Mutant/          # All scripts & comparative analysis for the Apc KO mutant dataset (03slide4)
 ```
 
 ### WT/
@@ -44,4 +44,8 @@ The analyses were performed in R. Key packages include:
 * **Data handling**: dplyr, data.table, Matrix, hdf5r, arrow, rhdf5
 
 See [`packages.csv`](packages.csv) for a complete list of packages used across all scripts.
+
+## Data & Publication Pipelines Availability
+
+This public repository contains the analysis scripts (`WT/` and `Mutant/`). The self-contained manuscript figure replication bundle (`Publication_Pipelines/`) and raw/processed spatial and single-cell datasets (`Spatial/`, `Single-cell/`, `assets/`, `processed_objects/`) are kept in a private repository until publication.
 
